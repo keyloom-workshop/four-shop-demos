@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Voltline EV &amp; Hybrid | EV Repair &amp; Battery Care in Seattle</title>
+  <meta name="description" content="Independent EV and hybrid specialists in Seattle. High-voltage battery diagnostics, module-level repair, charging systems, hybrid service and loaner EVs. ASE L3 certified.">
+  <meta name="theme-color" content="#070C0A">
+  <meta property="og:title" content="Voltline EV &amp; Hybrid — Your EV deserves a specialist">
+  <meta property="og:description" content="Battery-first diagnostics and honest EV care in Seattle. Run a 60-second battery health check or book a certified technician online.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/hero.png">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%23C8F25D'/%3E%3Cpath d='M36 8 16 36h12l-3 20 23-31H35l1-17z' fill='%23070C0A'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoRepair",
+    "name": "Voltline EV & Hybrid",
+    "description": "Independent Seattle repair shop specializing in electric vehicles and hybrids: high-voltage battery diagnostics, charging systems, hybrid service and software.",
+    "image": "assets/images/hero.png",
+    "telephone": "+1-206-555-0182",
+    "email": "hello@voltline.co",
+    "priceRange": "$$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1420 Elliott Ave W",
+      "addressLocality": "Seattle",
+      "addressRegion": "WA",
+      "postalCode": "98119",
+      "addressCountry": "US"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": 47.6319, "longitude": -122.3775 },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "07:30", "closes": "18:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "15:00" }
+    ],
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "EV & hybrid services",
+      "itemListElement": [
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "High-voltage battery diagnostics & repair" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Charging systems" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Hybrid specialists" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Software & 12V" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Brakes, tires & suspension" } }
+      ]
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="3"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4 6.2 20.5l1.1-6.5L2.6 9.4l6.5-.9L12 2.6z"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/></symbol>
+    <symbol id="i-battery" viewBox="0 0 24 24"><rect x="2" y="7" width="16" height="10" rx="2.5"/><path d="M22 11v2M6 11v2M10 11v2"/></symbol>
+    <symbol id="i-plug" viewBox="0 0 24 24"><path d="M9 2v6M15 2v6M6 8h12v3a6 6 0 0 1-12 0V8zM12 17v5"/></symbol>
+    <symbol id="i-chip" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5" rx="1"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></symbol>
+    <symbol id="i-gauge" viewBox="0 0 24 24"><path d="M4 15a8 8 0 1 1 16 0"/><path d="m12 15 4-5"/><circle cx="12" cy="15" r="1.4"/></symbol>
+    <symbol id="i-car" viewBox="0 0 24 24"><path d="M5 17h14M3 13l2.2-5.4A2 2 0 0 1 7 6.4h10a2 2 0 0 1 1.8 1.2L21 13v4H3v-4z"/><circle cx="7.5" cy="17" r="1.6"/><circle cx="16.5" cy="17" r="1.6"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m22 7-10 6L2 7"/></symbol>
+  </svg>
+
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <p class="topbar__left"><span class="pulse-dot" aria-hidden="true"></span> Seattle's independent EV &amp; hybrid specialists</p>
+      <div class="topbar__right">
+        <span class="topbar__hours"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg> Mon–Fri 7:30–6 · Sat 9–3</span>
+        <a href="tel:+12065550182"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg> (206) 555-0182</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header" data-header>
+    <div class="container header__inner">
+      <a class="logo" href="#top" aria-label="Voltline EV & Hybrid — home">
+        <span class="logo__mark" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-bolt"/></svg></span>
+        <span class="logo__text"><span class="logo__name">voltline</span><span class="logo__tag">EV &amp; Hybrid Care · Seattle</span></span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#services">Services</a>
+        <a href="#battery-check">Battery check</a>
+        <a href="#savings">Savings</a>
+        <a href="#why">Why Voltline</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="header__actions">
+        <button type="button" class="bookings-btn" data-open-bookings aria-label="View my bookings">
+          <svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg>
+          <span class="bookings-btn__label">My bookings</span>
+          <span class="badge" data-booking-count hidden>0</span>
+        </button>
+        <button type="button" class="btn btn--primary header__cta" data-open-booking>Book a service <svg class="icon icon--arrow" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        <button type="button" class="nav-toggle" data-nav-toggle aria-controls="mobileNav" aria-expanded="false" aria-label="Open menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobileNav" aria-label="Mobile" hidden>
+      <a href="#services">Services</a>
+      <a href="#battery-check">Battery health check</a>
+      <a href="#savings">EV savings calculator</a>
+      <a href="#why">Why Voltline</a>
+      <a href="#reviews">Owner reviews</a>
+      <a href="#faq">FAQ</a>
+      <div class="mobile-nav__actions">
+        <button type="button" class="btn btn--primary" data-open-booking>Book a service</button>
+        <a class="btn btn--ghost" href="tel:+12065550182"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg> (206) 555-0182</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="pill-label" data-reveal><i aria-hidden="true"></i> ASE L3 certified · High-voltage safe</p>
+          <h1 data-reveal style="--delay:70ms">Your EV deserves a specialist.<br><span class="grad">Not a guess.</span></h1>
+          <p class="hero__lead" data-reveal style="--delay:140ms">Dealer-level diagnostics and honest, module-first repairs for electric and hybrid vehicles — without the dealership wait, markup, or mystery.</p>
+          <div class="hero__actions" data-reveal style="--delay:200ms">
+            <button type="button" class="btn btn--primary btn--lg" data-open-booking>Book a service <svg class="icon icon--arrow" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+            <a class="btn btn--ghost btn--lg" href="#battery-check"><svg class="icon" aria-hidden="true"><use href="#i-gauge"/></svg> Run a battery health check</a>
+          </div>
+          <div class="hero__stats" data-reveal style="--delay:260ms">
+            <div><strong>1,900+</strong><span>EVs &amp; hybrids serviced</span></div>
+            <div><strong>40+</strong><span>Models supported</span></div>
+            <div><strong>4.9 / 5</strong><span>From 320+ owner reviews</span></div>
+          </div>
+        </div>
+        <div class="hero__visual" data-reveal style="--delay:130ms">
+          <figure class="hero__frame">
+            <img src="assets/images/hero.png" alt="A technician reviewing diagnostics beside a sleek electric crossover on a lift in Voltline's dark, lime-lit EV workshop" width="1536" height="1024" fetchpriority="high">
+          </figure>
+          <div class="hud hud--health">
+            <p class="hud__label"><span class="pulse-dot" aria-hidden="true"></span> Live battery report</p>
+            <div class="hud__value"><strong>94<small>%</small></strong><span>State of health</span></div>
+            <div class="hud__bar" aria-hidden="true"><span></span></div>
+            <p class="hud__note"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> All modules balanced</p>
+          </div>
+          <div class="hud hud--loan">
+            <span class="hud__icon" aria-hidden="true"><svg class="icon"><use href="#i-car"/></svg></span>
+            <div><small>While yours is with us</small><strong>Loaner EVs available</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TICKER -->
+    <div class="ticker" aria-label="Brands we service">
+      <div class="ticker__track">
+        <div class="ticker__group">
+          <span>Tesla</span><span>Rivian</span><span>Lucid</span><span>Polestar</span><span>Ford</span><span>Hyundai</span><span>Kia</span><span>BMW</span><span>Mercedes-EQ</span><span>Toyota Hybrid</span><span>Lexus</span><span>Honda</span><span>Volvo</span>
+        </div>
+        <div class="ticker__group" aria-hidden="true">
+          <span>Tesla</span><span>Rivian</span><span>Lucid</span><span>Polestar</span><span>Ford</span><span>Hyundai</span><span>Kia</span><span>BMW</span><span>Mercedes-EQ</span><span>Toyota Hybrid</span><span>Lexus</span><span>Honda</span><span>Volvo</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- SERVICES -->
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">What we do</p>
+          <h2>Battery-first care for the <span class="accent">electrified era.</span></h2>
+          <p>From a single weak module to a stubborn charge-port fault, we diagnose at the cell and software level before recommending a repair.</p>
+        </div>
+        <div class="bento">
+          <article class="card card--battery" data-reveal>
+            <div class="card__media">
+              <span class="card__tag">Most requested</span>
+              <img src="assets/images/battery-lab.png" alt="Voltline technician in orange high-voltage gloves testing an open EV battery module at a diagnostic bench" loading="lazy" width="1024" height="768">
+            </div>
+            <div class="card__body">
+              <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-battery"/></svg></span>
+              <h3>High-voltage battery diagnostics &amp; repair</h3>
+              <p>We test every module, balance cells where it makes sense and give you a written health report — before any pack work is approved.</p>
+              <ul class="card__list">
+                <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Module-level testing, balancing &amp; replacement options</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Insulation, isolation &amp; thermal system checks</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Written battery health report with photos</li>
+              </ul>
+              <div class="card__foot">
+                <span class="card__price"><strong>From $249</strong> · 2–3 hrs</span>
+                <button type="button" class="card__link" data-open-booking data-service="battery">Book battery care <svg class="icon icon--arrow" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card card--charging" data-reveal style="--delay:80ms">
+            <div class="card__body">
+              <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-plug"/></svg></span>
+              <h3>Charging systems</h3>
+              <p>Car won't wake the charger? We troubleshoot onboard chargers, charge-port actuators, inlet temperature faults and AC/DC handshake errors — at home or on the road.</p>
+              <ul class="card__list">
+                <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Onboard charger &amp; charge-port repair</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Level 1, Level 2 &amp; DC fast-charge diagnosis</li>
+              </ul>
+              <div class="card__foot">
+                <span class="card__price"><strong>From $179</strong> · 90–120 min</span>
+                <button type="button" class="card__link" data-open-booking data-service="charging">Book charging care <svg class="icon icon--arrow" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card card--third" data-reveal>
+            <div class="card__body">
+              <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-gauge"/></svg></span>
+              <h3>Hybrid specialists</h3>
+              <p>Inverter cooling, hybrid battery reconditioning, transaxle service and the hybrid-specific faults general shops miss.</p>
+              <div class="card__foot">
+                <span class="card__price"><strong>From $219</strong> · 2–2.5 hrs</span>
+                <button type="button" class="card__link" data-open-booking data-service="hybrid">Book hybrid care <svg class="icon icon--arrow" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card card--third" data-reveal style="--delay:70ms">
+            <div class="card__body">
+              <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-chip"/></svg></span>
+              <h3>Software &amp; 12V</h3>
+              <p>Module programming, stubborn firmware updates, sensor calibration and the 12V battery issues that masquerade as bigger faults.</p>
+              <div class="card__foot">
+                <span class="card__price"><strong>From $129</strong> · 60–90 min</span>
+                <button type="button" class="card__link" data-open-booking data-service="software">Book software &amp; 12V <svg class="icon icon--arrow" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card card--third" data-reveal style="--delay:140ms">
+            <div class="card__body">
+              <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-car"/></svg></span>
+              <h3>Brakes, tires &amp; suspension</h3>
+              <p>Regen-aware brake care, low-rolling-resistance tire packages, alignment and suspension work that protects your range.</p>
+              <div class="card__foot">
+                <span class="card__price"><strong>From $119</strong> · 60–90 min</span>
+                <button type="button" class="card__link" data-open-booking data-service="chassis">Book chassis care <svg class="icon icon--arrow" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card card--wide" data-reveal>
+            <div class="card__wide-main">
+              <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#i-shield"/></svg></span>
+              <div>
+                <h3>Buying a used EV? Get a pre-purchase inspection.</h3>
+                <p>We scan the pack, review charging history and check the high-voltage system before you sign — so you know what you're buying.</p>
+              </div>
+            </div>
+            <div class="card__wide-action">
+              <span class="card__price"><strong>From $199</strong> · 75 min</span>
+              <button type="button" class="btn btn--ghost btn--sm" data-open-booking data-service="ppi">Book an EV inspection <svg class="icon icon--arrow" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- BATTERY HEALTH CHECK -->
+    <section class="section battery-check" id="battery-check">
+      <div class="container battery-check__grid">
+        <div class="battery-check__copy" data-reveal>
+          <p class="eyebrow">60-second battery check</p>
+          <h2>Is your range trying to <span class="accent">tell you something?</span></h2>
+          <p>Answer four quick questions and we'll estimate where your pack stands — plus the smartest next step. No email required, nothing to download.</p>
+          <ul class="bc-points">
+            <li><span><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg></span> Takes about 60 seconds</li>
+            <li><span><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg></span> No personal details needed</li>
+            <li><span><svg class="icon" aria-hidden="true"><use href="#i-gauge"/></svg></span> Instant score and tailored advice</li>
+          </ul>
+        </div>
+        <div class="bh-card" data-bh-card data-reveal style="--delay:100ms">
+          <div class="bh-top">
+            <span class="bh-top__label">Voltline diagnostic pre-check</span>
+            <span class="bh-top__step" data-bh-step>Question 1 of 4</span>
+          </div>
+          <div class="bh-progress" data-bh-progress aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+          <div class="bh-body" data-bh-body></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SAVINGS -->
+    <section class="section savings" id="savings">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">Charging math</p>
+          <h2>What does driving electric <span class="accent">actually save?</span></h2>
+          <p>Slide the numbers to match your commute and compare home charging with a gas car. Most Seattle drivers are surprised.</p>
+        </div>
+        <div class="savings__grid" data-reveal>
+          <div class="calc-panel" role="group" aria-label="Savings calculator inputs">
+            <div class="calc-row">
+              <div class="calc-row__head"><label for="calcMiles">Monthly driving</label><output for="calcMiles" data-calc-out="miles">1,100 mi</output></div>
+              <input class="range" id="calcMiles" data-calc="miles" type="range" min="500" max="2500" step="100" value="1100">
+            </div>
+            <div class="calc-row">
+              <div class="calc-row__head"><label for="calcGas">Gas price</label><output for="calcGas" data-calc-out="gasPrice">$4.30</output></div>
+              <input class="range" id="calcGas" data-calc="gasPrice" type="range" min="2.8" max="6" step="0.1" value="4.3">
+            </div>
+            <div class="calc-row">
+              <div class="calc-row__head"><label for="calcMpg">Gas car efficiency</label><output for="calcMpg" data-calc-out="mpg">27 mpg</output></div>
+              <input class="range" id="calcMpg" data-calc="mpg" type="range" min="16" max="45" step="1" value="27">
+            </div>
+            <div class="calc-row">
+              <div class="calc-row__head"><label for="calcRate">Home electricity rate</label><output for="calcRate" data-calc-out="rate">14¢/kWh</output></div>
+              <input class="range" id="calcRate" data-calc="rate" type="range" min="8" max="30" step="1" value="14">
+            </div>
+            <div class="calc-row">
+              <div class="calc-row__head"><label for="calcEff">EV efficiency</label><output for="calcEff" data-calc-out="eff">3.2 mi/kWh</output></div>
+              <input class="range" id="calcEff" data-calc="eff" type="range" min="2.4" max="4.2" step="0.1" value="3.2">
+            </div>
+          </div>
+          <div class="calc-results" aria-live="polite">
+            <p class="calc-results__eyebrow">Your estimated fuel savings</p>
+            <div class="calc-results__big"><strong data-calc-savings>$114</strong><span data-calc-savings-period>/ month</span></div>
+            <p class="calc-results__label" data-calc-savings-label>Compared with a gasoline car at your inputs.</p>
+            <div class="calc-bars">
+              <div class="calc-bar">
+                <div class="calc-bar__head"><span>Gas car</span><strong data-calc-gas>$175</strong></div>
+                <div class="calc-bar__track"><div class="calc-bar__fill" data-calc-gas-bar style="width:100%"></div></div>
+              </div>
+              <div class="calc-bar">
+                <div class="calc-bar__head"><span>Your EV at home</span><strong data-calc-ev>$48</strong></div>
+                <div class="calc-bar__track"><div class="calc-bar__fill calc-bar__fill--ev" data-calc-ev-bar style="width:27%"></div></div>
+              </div>
+            </div>
+            <div class="calc-stats">
+              <div class="calc-stat"><small>Annual savings</small><strong data-calc-annual>$1,371</strong></div>
+              <div class="calc-stat"><small>5-year savings</small><strong data-calc-five>$6,855</strong></div>
+              <div class="calc-stat"><small>Tailpipe CO₂ avoided</small><strong data-calc-co2>4.8 tons/yr</strong></div>
+              <div class="calc-stat"><small>Home charging / month</small><strong data-calc-ev2>$48</strong></div>
+            </div>
+            <button type="button" class="calc-reset" data-calc-reset>Reset to defaults</button>
+            <p class="calc-results__note">Estimate only — assumes home charging, excludes maintenance and incentives. Tailpipe CO₂ uses 19.6 lb per gallon of gasoline.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY -->
+    <section class="section why" id="why">
+      <div class="container">
+        <div class="why__grid">
+          <figure class="why__media" data-reveal>
+            <img src="assets/images/charging-bay.png" alt="A sleek electric crossover plugged into a minimalist charging bay at dusk with Pacific Northwest evergreens behind it" loading="lazy" width="1024" height="768">
+            <figcaption><span class="pulse-dot" aria-hidden="true"></span> 2,400 sq ft · High-voltage-safe bays · Seattle</figcaption>
+          </figure>
+          <div class="why__copy" data-reveal style="--delay:90ms">
+            <p class="eyebrow">Why Voltline</p>
+            <h2>Dealer-level capability. <span class="accent">Independent honesty.</span></h2>
+            <p>We opened Voltline in 2017 because EV owners deserved a third option: better than a general shop, more transparent than a dealer. Everything here is built around one idea — diagnose deeply, repair precisely, explain plainly.</p>
+            <div class="why__features">
+              <div class="why-feature"><span class="why-feature__num">01</span><div><h3>We speak high voltage</h3><p>ASE L3 certified technicians, PPE-rated bays, insulated tooling and documented safety procedures on every high-voltage job.</p></div></div>
+              <div class="why-feature"><span class="why-feature__num">02</span><div><h3>Module-level repair, not just replacement</h3><p>When it's safe and sound, we test, balance and replace individual modules — often a fraction of the cost of a full pack swap.</p></div></div>
+              <div class="why-feature"><span class="why-feature__num">03</span><div><h3>Tooling for 40+ models</h3><p>OEM-level diagnostics and service information for Tesla, Rivian, Lucid, Polestar, Ford, Hyundai, Kia, GM, BMW, Mercedes-EQ, Volvo and Toyota hybrids.</p></div></div>
+              <div class="why-feature"><span class="why-feature__num">04</span><div><h3>Warranty-safe records</h3><p>Every visit comes with a digital health report and documentation that protects your factory coverage — we follow OEM procedures, step for step.</p></div></div>
+            </div>
+          </div>
+        </div>
+        <ol class="process" data-reveal aria-label="How a Voltline visit works">
+          <li><span>STEP 01</span><strong>Scan</strong><p>Full-system and pack-level diagnostics in our first hour with the car.</p></li>
+          <li><span>STEP 02</span><strong>Plan</strong><p>You get options, photos and a written price before we open a tool.</p></li>
+          <li><span>STEP 03</span><strong>Repair</strong><p>Certified tech, documented torque and safety checks at every stage.</p></li>
+          <li><span>STEP 04</span><strong>Verify</strong><p>Road test, re-scan and a clean health report handed back with your keys.</p></li>
+        </ol>
+        <div class="why__stats" data-reveal>
+          <div class="why-stat"><strong>1,900+</strong><span>EVs &amp; hybrids serviced</span></div>
+          <div class="why-stat"><strong>98%</strong><span>First-visit fix rate</span></div>
+          <div class="why-stat"><strong>40+</strong><span>Models supported</span></div>
+          <div class="why-stat"><strong>4.9 / 5</strong><span>Average owner rating</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="section reviews" id="reviews">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">Owner stories</p>
+          <h2>Range confidence, <span class="accent">restored.</span></h2>
+        </div>
+        <div class="reviews__grid">
+          <article class="review-card" data-reveal>
+            <div class="review-stars" aria-label="5 out of 5 stars"><svg class="icon icon--fill"><use href="#i-star"/></svg><svg class="icon icon--fill"><use href="#i-star"/></svg><svg class="icon icon--fill"><use href="#i-star"/></svg><svg class="icon icon--fill"><use href="#i-star"/></svg><svg class="icon icon--fill"><use href="#i-star"/></svg></div>
+            <blockquote>“My Model 3 threw a BMS error that two shops wouldn't touch. Voltline tested every module, replaced one, and saved me a five-figure pack swap.”</blockquote>
+            <footer><strong>Kenji A.</strong><span>2019 Tesla Model 3 · Battery module repair</span></footer>
+          </article>
+          <article class="review-card" data-reveal style="--delay:80ms">
+            <div class="review-stars" aria-label="5 out of 5 stars"><svg class="icon icon--fill"><use href="#i-star"/></svg><svg class="icon icon--fill"><use href="#i-star"/></svg><svg class="icon icon--fill"><use href="#i-star"/></svg><svg class="icon icon--fill"><use href="#i-star"/></svg><svg class="icon icon--fill"><use href="#i-star"/></svg></div>
+            <blockquote>“They found the coolant leak in my hybrid inverter that the dealer missed twice. Clear photos, clear price, zero drama.”</blockquote>
+            <footer><strong>Sofia R.</strong><span>2017 Toyota Prius Prime · Inverter cooling repair</span></footer>
+          </article>
+          <article class="review-card" data-reveal style="--delay:160ms">
+            <div class="review-stars" aria-label="5 out of 5 stars"><svg class="icon icon--fill"><use href="#i-star"/></svg><svg class="icon icon--fill"><use href="#i-star"/></svg><svg class="icon icon--fill"><use href="#i-star"/></svg><svg class="icon icon--fill"><use href="#i-star"/></svg><svg class="icon icon--fill"><use href="#i-star"/></svg></div>
+            <blockquote>“Dropped my Rivian off with a full battery report, and they set me up with a loaner so I could still get to work. This is how EV service should feel.”</blockquote>
+            <footer><strong>Marcus L.</strong><span>2023 Rivian R1S · Pre-trip inspection</span></footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq" id="faq">
+      <div class="container faq__grid">
+        <div class="faq__intro" data-reveal>
+          <p class="eyebrow">Good questions</p>
+          <h2>Straight answers, <span class="accent">no jargon.</span></h2>
+          <p>Still unsure if we're the right shop for your EV or hybrid? Call us — if we can't help, we'll point you to someone who can.</p>
+          <a class="faq__call" href="tel:+12065550182"><span class="faq__call-icon"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></span><span><small>Talk to a technician</small><strong>(206) 555-0182</strong></span></a>
+        </div>
+        <div class="faq__list" data-accordion="single" data-reveal style="--delay:90ms">
+          <div class="acc-item is-open">
+            <button type="button" class="acc-trigger" id="vfaq1-btn" aria-expanded="true" aria-controls="vfaq1">Will independent service void my EV warranty?<span class="acc-icon" aria-hidden="true"></span></button>
+            <div class="acc-panel" id="vfaq1" role="region" aria-labelledby="vfaq1-btn"><p>No. Federal law protects your right to use an independent shop, and we follow OEM service schedules and procedures. We document every step and keep digital records so your factory warranty stays intact.</p></div>
+          </div>
+          <div class="acc-item">
+            <button type="button" class="acc-trigger" id="vfaq2-btn" aria-expanded="false" aria-controls="vfaq2">Do you replace the whole battery pack or repair modules?<span class="acc-icon" aria-hidden="true"></span></button>
+            <div class="acc-panel" id="vfaq2" role="region" aria-labelledby="vfaq2-btn" hidden><p>It depends on what the diagnostics show. We start at the module level and repair or balance individual modules when that's safe and reliable. If a full pack replacement is the right call, we explain why, lay out all options and never mark up the pack.</p></div>
+          </div>
+          <div class="acc-item">
+            <button type="button" class="acc-trigger" id="vfaq3-btn" aria-expanded="false" aria-controls="vfaq3">Which brands do you work on?<span class="acc-icon" aria-hidden="true"></span></button>
+            <div class="acc-panel" id="vfaq3" role="region" aria-labelledby="vfaq3-btn" hidden><p>We service most mainstream EVs and hybrids, including Tesla, Rivian, Lucid, Polestar, Ford, GM, Hyundai, Kia, Nissan, BMW, Mercedes-EQ, Audi, Porsche, Volvo, Toyota, Lexus and Honda. Not sure about yours? Call us with the year, make and model.</p></div>
+          </div>
+          <div class="acc-item">
+            <button type="button" class="acc-trigger" id="vfaq4-btn" aria-expanded="false" aria-controls="vfaq4">Do you offer loaners or shuttle service?<span class="acc-icon" aria-hidden="true"></span></button>
+            <div class="acc-panel" id="vfaq4" role="region" aria-labelledby="vfaq4-btn" hidden><p>Yes. Complimentary loaner EVs are available for multi-day repairs, subject to availability — just tick the loaner box when you book. For same-day visits we offer a shuttle drop-off or a rideshare credit.</p></div>
+          </div>
+          <div class="acc-item">
+            <button type="button" class="acc-trigger" id="vfaq5-btn" aria-expanded="false" aria-controls="vfaq5">How long does a battery health diagnostic take?<span class="acc-icon" aria-hidden="true"></span></button>
+            <div class="acc-panel" id="vfaq5" role="region" aria-labelledby="vfaq5-btn" hidden><p>Plan on two to three hours. That covers a full system scan, module-level battery testing, a charging check and a road test. You'll leave with a written report and photos the same day.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+      <div class="container cta__inner">
+        <div>
+          <p class="eyebrow">Ready when you are</p>
+          <h2>Range anxiety ends with a real diagnosis.</h2>
+          <p>Book a certified EV technician online, or call and talk to one directly. We'll tell you what's likely, what it costs and how long we'll need your car.</p>
+        </div>
+        <div class="cta__actions">
+          <button type="button" class="btn btn--dark btn--lg" data-open-booking>Book a service <svg class="icon icon--arrow" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          <a class="btn btn--ghost btn--lg" href="tel:+12065550182">Call (206) 555-0182</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__top">
+      <div class="footer__brand">
+        <a class="logo" href="#top" aria-label="Voltline — back to top">
+          <span class="logo__mark" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-bolt"/></svg></span>
+          <span class="logo__text"><span class="logo__name">voltline</span><span class="logo__tag">EV &amp; Hybrid Care · Seattle</span></span>
+        </a>
+        <p>Independent, battery-first care for electric and hybrid vehicles in Seattle. 1420 Elliott Ave W, Seattle, WA 98119.</p>
+      </div>
+      <div class="footer__col">
+        <h4>Explore</h4>
+        <a href="#services">Services</a>
+        <a href="#battery-check">Battery check</a>
+        <a href="#savings">Savings calculator</a>
+        <a href="#why">Why Voltline</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <div class="footer__col">
+        <h4>Popular visits</h4>
+        <button type="button" class="footer-link" data-open-booking data-service="battery">Battery diagnostics</button>
+        <button type="button" class="footer-link" data-open-booking data-service="charging">Charging systems</button>
+        <button type="button" class="footer-link" data-open-booking data-service="hybrid">Hybrid specialists</button>
+        <button type="button" class="footer-link" data-open-booking data-service="ppi">Pre-purchase EV inspection</button>
+      </div>
+      <div class="footer__col footer__news">
+        <h4>The Charge Report</h4>
+        <p>One practical EV ownership tip a month. No spam, ever.</p>
+        <form class="newsletter" data-newsletter data-success="You're subscribed. Welcome to The Charge Report." novalidate>
+          <label class="sr-only" for="vNewsEmail">Email address</label>
+          <input id="vNewsEmail" type="email" name="email" placeholder="you@email.com" autocomplete="email" required>
+          <button type="submit" aria-label="Subscribe to The Charge Report"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        </form>
+        <p data-form-msg role="status"></p>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>© <span data-year>2026</span> Voltline EV &amp; Hybrid · 1420 Elliott Ave W, Seattle, WA 98119 · Mon–Fri 7:30–6, Sat 9–3</p>
+      <div>
+        <button type="button" class="footer-link" data-open-bookings>Manage bookings</button>
+        <button type="button" class="footer-link" data-modal-open="legalModal">Privacy &amp; terms</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BOOKING MODAL -->
+  <div class="modal" id="bookingModal" hidden aria-hidden="true">
+    <div class="modal__backdrop" aria-hidden="true"></div>
+    <div class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="bookingTitle">
+      <div class="modal__head">
+        <div>
+          <p class="modal__eyebrow" id="bookingTitle">Book a service · Voltline EV</p>
+          <ol class="steps" aria-label="Booking progress">
+            <li class="step is-active" data-step-dot="1"><span>1</span>Service</li>
+            <li class="step" data-step-dot="2"><span>2</span>Date &amp; time</li>
+            <li class="step" data-step-dot="3"><span>3</span>Details</li>
+          </ol>
+        </div>
+        <button type="button" class="modal__close icon-btn" data-modal-close aria-label="Close booking dialog"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button>
+      </div>
+      <div class="modal__scroll">
+        <form id="bookingForm" novalidate>
+          <section class="bstep" data-bstep="1">
+            <h3 class="bstep__title" tabindex="-1" data-step-heading="1">What does your EV need?</h3>
+            <p class="bstep__sub">Not sure? Pick the closest match — we'll confirm the scope with you before any work.</p>
+            <div class="choice-group choice-grid" data-required data-error="Please choose a service to continue.">
+              <label class="choice">
+                <input type="radio" name="service" value="battery" data-name="High-voltage battery diagnostics" data-price="$249+" data-duration="180" data-meta="From $249 · 2–3 hrs">
+                <span class="choice__radio" aria-hidden="true"></span>
+                <span class="choice__body"><span class="choice__title">Battery diagnostics &amp; repair</span><span class="choice__meta">From $249 · 2–3 hrs</span></span>
+              </label>
+              <label class="choice">
+                <input type="radio" name="service" value="charging" data-name="Charging systems" data-price="$179+" data-duration="120" data-meta="From $179 · 90–120 min">
+                <span class="choice__radio" aria-hidden="true"></span>
+                <span class="choice__body"><span class="choice__title">Charging systems</span><span class="choice__meta">From $179 · 90–120 min</span></span>
+              </label>
+              <label class="choice">
+                <input type="radio" name="service" value="hybrid" data-name="Hybrid specialists" data-price="$219+" data-duration="150" data-meta="From $219 · 2–2.5 hrs">
+                <span class="choice__radio" aria-hidden="true"></span>
+                <span class="choice__body"><span class="choice__title">Hybrid specialists</span><span class="choice__meta">From $219 · 2–2.5 hrs</span></span>
+              </label>
+              <label class="choice">
+                <input type="radio" name="service" value="software" data-name="Software &amp; 12V" data-price="$129+" data-duration="90" data-meta="From $129 · 60–90 min">
+                <span class="choice__radio" aria-hidden="true"></span>
+                <span class="choice__body"><span class="choice__title">Software &amp; 12V</span><span class="choice__meta">From $129 · 60–90 min</span></span>
+              </label>
+              <label class="choice">
+                <input type="radio" name="service" value="chassis" data-name="Brakes, tires &amp; suspension" data-price="$119+" data-duration="90" data-meta="From $119 · 60–90 min">
+                <span class="choice__radio" aria-hidden="true"></span>
+                <span class="choice__body"><span class="choice__title">Brakes, tires &amp; suspension</span><span class="choice__meta">From $119 · 60–90 min</span></span>
+              </label>
+              <label class="choice">
+                <input type="radio" name="service" value="ppi" data-name="Pre-purchase EV inspection" data-price="$199+" data-duration="75" data-meta="From $199 · 75 min">
+                <span class="choice__radio" aria-hidden="true"></span>
+                <span class="choice__body"><span class="choice__title">Pre-purchase EV inspection</span><span class="choice__meta">From $199 · 75 min</span></span>
+              </label>
+              <p class="field__error" data-group-error role="alert"></p>
+            </div>
+          </section>
+
+          <section class="bstep" data-bstep="2" hidden>
+            <h3 class="bstep__title" tabindex="-1" data-step-heading="2">Pick a bay time.</h3>
+            <p class="bstep__sub">High-voltage bays are limited, so we hold your slot in real time. Closed Sundays.</p>
+            <div class="field">
+              <span class="field__label">Choose a date</span>
+              <div class="date-list" data-date-list role="group" aria-label="Available dates"></div>
+            </div>
+            <div class="field" style="margin-top:1.1rem">
+              <span class="field__label">Available times <small>Pacific Time · Seattle</small></span>
+              <div class="slot-list" data-slot-list role="group" aria-label="Available times"></div>
+              <p class="field__error" data-schedule-error role="alert"></p>
+            </div>
+          </section>
+
+          <section class="bstep" data-bstep="3" hidden>
+            <h3 class="bstep__title" tabindex="-1" data-step-heading="3">Tell us about your EV.</h3>
+            <p class="bstep__sub">We'll match your visit with the right certified technician and bay.</p>
+            <div class="form-grid">
+              <div class="field">
+                <label class="field__label" for="vbFirst">First name</label>
+                <input class="input" id="vbFirst" name="firstName" type="text" autocomplete="given-name" placeholder="Jordan" required minlength="2" data-error="Please enter your first name.">
+                <p class="field__error" role="alert"></p>
+              </div>
+              <div class="field">
+                <label class="field__label" for="vbLast">Last name</label>
+                <input class="input" id="vbLast" name="lastName" type="text" autocomplete="family-name" placeholder="Lee" required minlength="2" data-error="Please enter your last name.">
+                <p class="field__error" role="alert"></p>
+              </div>
+              <div class="field">
+                <label class="field__label" for="vbEmail">Email</label>
+                <input class="input" id="vbEmail" name="email" type="email" autocomplete="email" placeholder="jordan@email.com" required data-error="Enter a valid email so we can send your health report.">
+                <p class="field__error" role="alert"></p>
+              </div>
+              <div class="field">
+                <label class="field__label" for="vbPhone">Phone</label>
+                <input class="input" id="vbPhone" name="phone" type="tel" autocomplete="tel" placeholder="(206) 555-0123" required data-error="Enter a phone number where we can reach you.">
+                <p class="field__error" role="alert"></p>
+              </div>
+              <div class="field field--full">
+                <label class="field__label" for="vbVehicle">Your vehicle <small>Year, make &amp; model</small></label>
+                <input class="input" id="vbVehicle" name="vehicle" type="text" placeholder="2022 Tesla Model Y" required data-error="Tell us the year, make and model of your EV or hybrid.">
+                <p class="field__error" role="alert"></p>
+              </div>
+              <div class="field field--full">
+                <label class="field__label" for="vbNotes">What's going on? <small>Optional</small></label>
+                <textarea class="input" id="vbNotes" name="notes" rows="3" placeholder="Error messages, range changes, charging behavior, anything else…"></textarea>
+              </div>
+            </div>
+            <div class="booking-summary" aria-label="Booking summary">
+              <div class="booking-summary__row"><span>Service</span><strong data-summary-service>Not selected yet</strong></div>
+              <div class="booking-summary__row"><span>When</span><strong data-summary-datetime>Choose a date &amp; time</strong></div>
+              <div class="booking-summary__row"><span>Estimate from</span><strong data-summary-price>—</strong></div>
+            </div>
+            <label class="check-field check-field--plain">
+              <input type="checkbox" name="loaner" value="yes">
+              <span>I'd like a loaner EV if one is available (multi-day repairs).</span>
+            </label>
+            <label class="check-field field">
+              <input type="checkbox" name="consent" required data-error="Please agree to be contacted about this appointment.">
+              <span>I agree to be contacted by Voltline about this appointment. I understand this is a request until confirmed by the shop.</span>
+              <p class="field__error" role="alert"></p>
+            </label>
+          </section>
+
+          <section class="bstep" data-bstep="4" hidden>
+            <div data-confirmation></div>
+          </section>
+        </form>
+      </div>
+      <div class="modal__foot">
+        <button type="button" class="btn btn--ghost btn--sm" data-booking-back hidden>← Back</button>
+        <span class="modal__count" data-step-count>Step 1 of 3</span>
+        <button type="button" class="btn btn--primary" data-booking-next>Continue</button>
+        <button type="button" class="btn btn--primary" data-booking-done hidden>Done</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MY BOOKINGS MODAL -->
+  <div class="modal" id="bookingsModal" hidden aria-hidden="true">
+    <div class="modal__backdrop" aria-hidden="true"></div>
+    <div class="modal__panel modal__panel--narrow" role="dialog" aria-modal="true" aria-labelledby="bookingsTitle">
+      <div class="modal__head">
+        <div>
+          <p class="modal__eyebrow">Saved on this device</p>
+          <h2 class="modal__title" id="bookingsTitle">My bookings</h2>
+        </div>
+        <button type="button" class="modal__close icon-btn" data-modal-close aria-label="Close my bookings"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button>
+      </div>
+      <div class="modal__scroll">
+        <div class="bookings-list" data-bookings-list></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- LEGAL MODAL -->
+  <div class="modal" id="legalModal" hidden aria-hidden="true">
+    <div class="modal__backdrop" aria-hidden="true"></div>
+    <div class="modal__panel modal__panel--narrow" role="dialog" aria-modal="true" aria-labelledby="legalTitle">
+      <div class="modal__head">
+        <div>
+          <p class="modal__eyebrow">The fine print, in plain English</p>
+          <h2 class="modal__title" id="legalTitle">Privacy &amp; terms</h2>
+        </div>
+        <button type="button" class="modal__close icon-btn" data-modal-close aria-label="Close privacy and terms"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button>
+      </div>
+      <div class="modal__scroll legal">
+        <h3>Privacy summary</h3>
+        <p>We collect only the details you share when booking — name, contact information and vehicle details — and use them solely to schedule and confirm your service. Bookings and battery-check answers made on this site stay in your browser on this device. We never sell your data.</p>
+        <h3>Terms summary</h3>
+        <ul>
+          <li>Battery health scores and savings figures are educational estimates, not a diagnosis or a guarantee of repair cost.</li>
+          <li>Service prices shown online are starting points; a firm quote follows inspection and is approved by you in writing.</li>
+          <li>High-voltage work is performed only by certified technicians following OEM procedures.</li>
+          <li>Appointment requests are confirmed by our service team during shop hours.</li>
+        </ul>
+        <p>Questions? Call <a href="tel:+12065550182">(206) 555-0182</a> or email <a href="mailto:hello@voltline.co">hello@voltline.co</a>.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/ui-core.js" defer></script>
+  <script src="js/booking-core.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
