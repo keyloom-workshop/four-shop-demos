@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ridgeline Auto Works — Independent Auto Repair in Tucson, AZ</title>
+<meta name="description" content="A two-bay independent shop on North Stone Avenue in Tucson. Brakes, diagnostics, A/C, suspension and maintenance for most gas cars and light trucks. Prices on the page, a quote before we start.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css?v=20261214d">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-brake" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+    <circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.2"/>
+    <path d="M12 3v3.6M12 17.4V21M3 12h3.6M17.4 12H21M5.6 5.6l2.5 2.5M15.9 15.9l2.5 2.5M18.4 5.6l-2.5 2.5M8.1 15.9l-2.5 2.5"/>
+  </symbol>
+  <symbol id="i-wrench" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+    <path d="M15.4 4.2a4.6 4.6 0 0 0-5.8 6.1L3.9 16a2 2 0 1 0 2.8 2.8l5.7-5.7a4.6 4.6 0 0 0 6.1-5.8l-2.6 2.6-2.5-.5-.5-2.5z"/>
+  </symbol>
+  <symbol id="i-snow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+    <path d="M12 2v20M4 6.5l16 11M20 6.5l-16 11"/>
+    <path d="M12 6l2.2-2M12 6L9.8 4M12 18l2.2 2M12 18l-2.2 2M6.6 9.2 4 8.6M6.6 9.2 6 11.8M17.4 14.8 20 15.4M17.4 14.8 18 12.2M17.4 9.2 20 8.6M17.4 9.2 18 11.8M6.6 14.8 4 15.4M6.6 14.8 6 12.2"/>
+  </symbol>
+  <symbol id="i-spring" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+    <path d="M6 3h12M6 21h12"/><path d="M8 3v2.4c0 1.4 8 1.4 8 3.6s-8 2.2-8 4.4 8 2.2 8 4.4V21"/>
+  </symbol>
+  <symbol id="i-tire" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+    <circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/>
+    <path d="M12 3v5M12 16v5M3 12h5M16 12h5"/>
+  </symbol>
+  <symbol id="i-engine" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+    <path d="M4 12h2l1.6-3H13l1.5 3H17V9h3v6h-3v-2h-2.5l-1.5 3H7.6L6 13H4z"/>
+    <path d="M9 5.5h5M11.5 5.5V9"/>
+  </symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+    <path d="M6.5 3.5 9 8l-2 2.2a12 12 0 0 0 6.8 6.8L16 15l4.5 2.5-1.2 3a1.5 1.5 0 0 1-1.6.9C10.5 20.6 3.4 13.5 2.6 5.3a1.5 1.5 0 0 1 .9-1.6z"/>
+  </symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+    <path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/>
+  </symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+    <rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 9.5h17M8 3v4M16 3v4M8 13h3M8 16.5h7"/>
+  </symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+    <circle cx="12" cy="12" r="9"/><path d="M12 7v5.4l3.6 2.1"/>
+  </symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+    <path d="M12 2.8 20 6v6.2c0 4.6-3.4 7.9-8 9-4.6-1.1-8-4.4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-4.8"/>
+  </symbol>
+</svg>
+
+<div class="utility">
+  <div class="shell">
+    <span class="status"><span class="dot" id="statusDot"></span><span id="statusText">Mon–Fri 7:30–5:30</span></span>
+    <span class="hours-line" style="color:#9aa3ad">2140 N Stone Ave, Tucson</span>
+    <span class="spacer"></span>
+    <a class="phone" href="tel:+15205550134">(520) 555-0134</a>
+    <a class="book-link" href="book.html">Book a time &rarr;</a>
+  </div>
+</div>
+
+<header class="site-head">
+  <div class="shell">
+    <a class="brand" href="index.html" aria-label="Ridgeline Auto Works, home">
+      <svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true">
+        <rect width="40" height="40" fill="#11151a"/>
+        <path d="M6 27.5 14 14l5 8 4-6 11 11.5z" fill="#b8451f"/>
+        <path d="M6 31h28" stroke="#f1ece2" stroke-width="2"/>
+      </svg>
+      <span class="brand-name">Ridgeline<span>Auto Works · Tucson</span></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="services.html">Services &amp; prices</a>
+      <a href="shop.html">The shop</a>
+      <a href="index.html#visit">Hours &amp; location</a>
+      <a href="book.html">Book a time</a>
+    </nav>
+    <div class="head-cta">
+      <a class="head-call" href="tel:+15205550134"><small>Call the shop</small><strong>(520) 555-0134</strong></a>
+      <a class="btn btn-primary btn-sm" href="book.html">Book a time</a>
+    </div>
+    <button class="burger" aria-label="Menu" aria-expanded="false" data-menu><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero">
+    <div class="shell">
+      <div class="hero-copy">
+        <p class="hero-kicker"><b>Since 2004</b> · Two bays on Stone Ave</p>
+        <h1>Tell us what it&rsquo;s doing. <em>We&rsquo;ll tell you what it takes.</em></h1>
+        <p class="hero-lede">Brakes, check-engine lights, A/C, steering and the maintenance that keeps a car out of the shop. A quote in writing before anyone touches a wrench.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary arrow" href="book.html">Request a drop-off</a>
+          <a class="btn btn-light" href="services.html">See what things cost</a>
+        </div>
+        <p class="hero-meta">
+          <span><svg width="17" height="17"><use href="#i-shield"/></svg> 24 month / 24,000 mile warranty</span>
+          <span><svg width="17" height="17"><use href="#i-clock"/></svg> <span id="heroStatus">Open today until 5:30 PM</span></span>
+        </p>
+      </div>
+      <div class="hero-photo">
+        <img src="assets/img/hero-bay.jpg" alt="A pickup on the lift in the shop's first bay, desert mountains visible through the open door" width="1672" height="941" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+
+  <div class="action-strip">
+    <div class="shell">
+      <a href="book.html">
+        <svg width="26" height="26"><use href="#i-cal"/></svg>
+        <span><b>Request a drop-off</b><small>Pick a day and a two-hour window</small></span>
+      </a>
+      <a href="tel:+15205550134">
+        <svg width="26" height="26"><use href="#i-phone"/></svg>
+        <span><b>(520) 555-0134</b><small>A person answers, not a menu</small></span>
+      </a>
+      <a href="index.html#visit">
+        <svg width="26" height="26"><use href="#i-pin"/></svg>
+        <span><b>2140 N Stone Ave</b><small>Two blocks north of Grant Road</small></span>
+      </a>
+    </div>
+  </div>
+
+  <section class="section" id="services">
+    <div class="shell">
+      <div class="section-head">
+        <p class="eyebrow">What we fix</p>
+        <h2>Six things, done properly</h2>
+        <p>We are a small shop and we stay in our lane. If the job needs a dealer tool, a body shop or a transmission bench, we say so and send you to someone who has it.</p>
+      </div>
+      <div class="grid-3">
+        <a class="svc" href="services.html#brakes">
+          <svg width="30" height="30"><use href="#i-brake"/></svg>
+          <h3>Brakes</h3>
+          <p>Pads, rotors, calipers, brake fluid and the hose that is about to let go. We show you the worn part.</p>
+          <span class="from">Front pads &amp; rotors <span>from $340</span></span>
+        </a>
+        <a class="svc" href="services.html#diagnostics">
+          <svg width="30" height="30"><use href="#i-engine"/></svg>
+          <h3>Check-engine light</h3>
+          <p>A real diagnosis, not a code read. $145, and it comes off the repair if you let us do the work.</p>
+          <span class="from">Diagnostic <span>$145</span></span>
+        </a>
+        <a class="svc" href="services.html#ac">
+          <svg width="30" height="30"><use href="#i-snow"/></svg>
+          <h3>A/C &amp; heat</h3>
+          <p>An Arizona summer is not a good place to guess. We leak-test first, then quote the repair.</p>
+          <span class="from">A/C service <span>from $180</span></span>
+        </a>
+        <a class="svc" href="services.html#suspension">
+          <svg width="30" height="30"><use href="#i-spring"/></svg>
+          <h3>Steering &amp; suspension</h3>
+          <p>Clunks, pulls, shimmies and tires wearing on one edge. Road test before and after.</p>
+          <span class="from">Alignment <span>$120</span></span>
+        </a>
+        <a class="svc" href="services.html#tires">
+          <svg width="30" height="30"><use href="#i-tire"/></svg>
+          <h3>Tires</h3>
+          <p>Mount, balance, rotate, TPMS, flat repair. We will tell you when a tire is still good.</p>
+          <span class="from">Mount &amp; balance <span>from $30</span></span>
+        </a>
+        <a class="svc" href="services.html#maintenance">
+          <svg width="30" height="30"><use href="#i-wrench"/></svg>
+          <h3>Oil &amp; maintenance</h3>
+          <p>Oil, filters, fluids, belts, batteries, and the mileage list for your car. Thirty minutes if you wait.</p>
+          <span class="from">Full synthetic <span>from $89</span></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section sand" id="symptoms">
+    <div class="shell">
+      <div class="section-head">
+        <p class="eyebrow">Start here</p>
+        <h2>What is the car actually doing?</h2>
+        <p>Pick the closest thing. You get what we would check, roughly what it costs, and whether it is safe to drive. No account, no email address.</p>
+      </div>
+      <div class="finder">
+        <div class="finder-list" role="group" aria-label="Symptoms" id="finderList"></div>
+        <div class="finder-out" id="finderOut" aria-live="polite">
+          <h3>Choose a symptom</h3>
+          <p class="lede">Nine common complaints, and what each one usually turns out to be on a car this age.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="prices">
+    <div class="shell">
+      <div class="section-head">
+        <p class="eyebrow">Prices</p>
+        <h2>On the page, before you call</h2>
+        <p>Ranges are for most cars and light trucks. Your quote is fixed once we have looked at the car, and we call before we go past it.</p>
+      </div>
+      <div class="price-wrap">
+        <table class="price-table">
+          <caption>What the common jobs run, parts and labor</caption>
+          <thead>
+            <tr><th scope="col">Job</th><th scope="col">Includes</th><th scope="col">Typical</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Full synthetic oil &amp; filter</td><td>Up to 6 quarts, new filter, 20-point check</td><td>$89–$115</td></tr>
+            <tr><td>Front brake pads &amp; rotors</td><td>Ceramic pads, coated rotors, hardware, brake clean</td><td>$340–$460</td></tr>
+            <tr><td>Rear brake pads or shoes</td><td>Pads or shoes, rotors or drums turned or replaced</td><td>$280–$420</td></tr>
+            <tr><td>Brake fluid flush</td><td>Full bleed at all four corners</td><td>$120</td></tr>
+            <tr><td>Diagnostic</td><td>Up to an hour with the scan tool and a road test, credited to the repair</td><td>$145</td></tr>
+            <tr><td>Four-wheel alignment</td><td>Before and after printout</td><td>$120</td></tr>
+            <tr><td>A/C service</td><td>Leak test, evacuate, recharge, vent temperature check</td><td>$180–$240</td></tr>
+            <tr><td>Battery</td><td>Test, replace, clean terminals, register to the car if it needs it</td><td>$210–$290</td></tr>
+          </tbody>
+        </table>
+        <aside class="price-note">
+          <h3>How we quote</h3>
+          <p>Labor is $145 an hour, billed in tenths. Parts are listed at our cost plus a set markup, printed on the estimate.</p>
+          <ul>
+            <li>The quote is fixed before we start.</li>
+            <li>If we find something else, you get a call with a price. Nothing gets added quietly.</li>
+            <li>You get the old parts back unless you tell us not to bother.</li>
+            <li>Two-year, 24,000-mile warranty on our parts and labor.</li>
+          </ul>
+          <p style="margin-top:20px"><a class="btn btn-dark btn-block arrow" href="services.html">All services &amp; prices</a></p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="section ink tight">
+    <div class="shell">
+      <div class="trust">
+        <div><b>22 years</b><p>Same address on North Stone since 2004. Same owner at the counter.</p></div>
+        <div><b>ASE certified</b><p>Master automobile technician, plus factory training on hybrids.</p></div>
+        <div><b>2 yr / 24k</b><p>Warranty on parts and labor, honored here, not at a call center.</p></div>
+        <div><b>2 bays</b><p>One shop, four cars a day. Your car is not parked in a field overnight.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="shell">
+      <div class="section-head">
+        <p class="eyebrow">From the counter</p>
+        <h2>What people say after</h2>
+        <p>Two notes from the last few months, printed with the job they came in for.</p>
+      </div>
+      <div class="reviews">
+        <div class="review">
+          <blockquote>&ldquo;I came in for a squeal and expected to be sold four rotors. They showed me the rear pads were fine and charged me for the front only. Two months later it still stops straight.&rdquo;</blockquote>
+          <p class="who"><b>Elena R.</b> · 2016 Honda CR-V · front pads &amp; rotors</p>
+        </div>
+        <div class="review">
+          <blockquote>&ldquo;The check-engine light had been on for a year and two other shops just cleared it. Marco kept the truck an extra day to find a cracked intake boot. It has not come back.&rdquo;</blockquote>
+          <p class="who"><b>Dwayne P.</b> · 2011 Ford F-150 · diagnostic &amp; intake repair</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section sand">
+    <div class="shell">
+      <div class="section-head">
+        <p class="eyebrow">A visit</p>
+        <h2>Four steps, no surprises</h2>
+      </div>
+      <div class="steps">
+        <div class="step"><h3>You describe it</h3><p>On the phone or in the request form. We ask when it happens, how often, and what changed.</p></div>
+        <div class="step"><h3>We look</h3><p>Road test and inspection. You get a written quote with the parts listed, and a call if anything else turns up.</p></div>
+        <div class="step"><h3>You approve</h3><p>Nothing starts until you say yes. If you would rather wait, we tell you what is safe to leave.</p></div>
+        <div class="step"><h3>We hand it back</h3><p>Old parts in a box, the work written on the invoice, and a date for the next thing due.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section visit" id="visit">
+    <div class="shell">
+      <div>
+        <p class="eyebrow">Find us</p>
+        <h2>Two blocks off the Grant Road exit</h2>
+        <p>Park in front of the first bay door. The counter is the door on the right, and the coffee is usually on. Drop-offs before 8:30 get looked at the same morning.</p>
+        <div class="visit-actions">
+          <a class="btn btn-primary arrow" href="book.html">Request a drop-off</a>
+          <a class="btn btn-light" href="tel:+15205550134">Call <span class="tel-inline">(520) 555-0134</span></a>
+        </div>
+      </div>
+      <div class="hours-card">
+        <h3>Hours this week</h3>
+        <ul class="hours-list" id="hoursList"></ul>
+        <address>
+          <b>Ridgeline Auto Works</b><br>
+          2140 N Stone Ave<br>
+          Tucson, AZ 85705<br>
+          <a href="tel:+15205550134" style="color:#fff;text-decoration:none">(520) 555-0134</a>
+        </address>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="shell">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <span class="brand-name">Ridgeline<span>Auto Works · Tucson</span></span>
+        <p>An independent two-bay shop on North Stone Avenue. Owner-operated since 2004.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html#brakes">Brakes</a></li>
+          <li><a href="services.html#diagnostics">Diagnostics</a></li>
+          <li><a href="services.html#ac">A/C &amp; heat</a></li>
+          <li><a href="services.html#suspension">Steering &amp; suspension</a></li>
+          <li><a href="services.html#maintenance">Oil &amp; maintenance</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>The shop</h4>
+        <ul>
+          <li><a href="shop.html">Who works here</a></li>
+          <li><a href="shop.html#equipment">Equipment</a></li>
+          <li><a href="services.html#warranty">Warranty</a></li>
+          <li><a href="book.html">Book a time</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Visit</h4>
+        <ul>
+          <li>2140 N Stone Ave</li>
+          <li>Tucson, AZ 85705</li>
+          <li><a href="tel:+15205550134">(520) 555-0134</a></li>
+          <li>Mon–Fri 7:30–5:30</li>
+          <li>Sat 8:00–1:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-legal">
+      <span>&copy; 2026 Ridgeline Auto Works</span>
+      <span class="spacer"></span>
+    </div>
+  </div>
+</footer>
+
+<nav class="mobile-bar" aria-label="Quick actions">
+  <a href="tel:+15205550134"><svg width="18" height="18"><use href="#i-phone"/></svg> Call</a>
+  <a href="book.html"><svg width="18" height="18"><use href="#i-cal"/></svg> Book a time</a>
+</nav>
+
+<script src="assets/app.js?v=20261214d"></script>
+</body>
+</html>
