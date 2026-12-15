@@ -84,6 +84,8 @@ body {
 
 .sg-list { list-style: none; margin: 0; padding: 0; }
 
+.sg-row > * { min-width: 0; }
+
 .sg-row {
     display: grid;
     gap: 18px;
@@ -100,11 +102,13 @@ body {
     }
 }
 
-.sg-shot { position: relative; margin: 0; }
+.sg-shot { position: relative; margin: 0; min-width: 0; overflow: hidden; }
 
 .sg-shot img {
     display: block;
     width: 100%;
+    max-width: 100%;
+    height: auto;
     aspect-ratio: 16 / 10.4;
     object-fit: cover;
     object-position: top left;
